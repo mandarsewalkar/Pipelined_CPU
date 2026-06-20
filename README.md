@@ -637,9 +637,7 @@ Execution Time = 4800 ns
 13800 / 4800 = 2.875x
 ```
 
-Measured speedup:
-
-# 2.85× Faster
+Measured speedup: **2.85× Faster**
 
 ---
 
